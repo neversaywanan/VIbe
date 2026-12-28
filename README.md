@@ -4,9 +4,9 @@
 >
 > **原生风格字幕 · 三大音乐电台 · 游戏内统一设置**
 
-[Alpha.5 下载](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.5) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
+[当前可下载：Alpha.4](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.4) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
 
-**当前版本：1.0 Alpha.5 / VISE 1.2.0**  
+**即将发布：1.0 Alpha.5 / VISE 1.2.0（暂停发布，正在修复 HUD 显示问题）**  
 **本轮测试平台：Darner Native 2026.12.27.01（Windows x64，游戏 Build 1.0.2.1）**。仍处于 Alpha 内测阶段，其他核心没有进行本轮实机验收。
 
 ## 01 · VIbe 是什么？
@@ -82,11 +82,11 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 
 其他核心不在本轮测试范围，不保证兼容。游戏自身和核心不包含在发行包中。
 
-普通玩家只需主包；开发者可在同一发布页下载对应源码包。
+以下是 Alpha.5 预定安装方式。当前公开可下载版本仍为 Alpha.4，请按旧版发行页说明安装。普通玩家只需主包；开发者可在同一发布页下载对应源码包。
 
 ### 1. 一键安装（推荐）
 
-1. 前往 [Alpha.5 发布页](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.5)，下载主包 `VIbe-1.0.0-alpha.5-VISE1.2.0.zip` 并完整解压。
+1. Alpha.5 尚未发布；正式开放后请前往发布页下载主包 `VIbe-1.0.0-alpha.5-VISE1.2.0.zip` 并完整解压。
 2. 正常退出游戏及启动器，双击 `install.bat`，输入 Darner-Native 启动器目录（或包含 darner.exe 的 native 目录）。
 3. 按提示选择网易云、QQ、酷狗是否安装。程序显示安装进度、检查冲突、备份已识别旧目录与配置，并迁移本地资源。
 4. 完成后启动游戏，进入「设置 → MOD」。如果原生标签暂未显示，尝试 F11。
@@ -132,7 +132,7 @@ vise.ini 中的 plugins_dir、scripts_dir、profiles_dir 应指向 Mods/VIbe 下
 
 从 VI-MOD 到 VIbe，是同一个项目持续迭代，不重新计算版本。
 
-- [Alpha.5](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.5)：更名、VISE 1.2.0、字幕与电台体验、安装结构升级。
+- Alpha.5（待发布）：更名、VISE 1.2.0、字幕与电台体验、安装结构升级。
 - [Alpha.4](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.4)：轮盘切歌/切歌单、播放模式拆分、去大型警情库、实时预览。
 - [Alpha.3](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.3)：安装迁移、字幕及三电台修复。
 - [Alpha.2](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.2)：酷狗、空间音效、菜单优化。
