@@ -171,10 +171,22 @@ vise.ini 中的 plugins_dir、scripts_dir、profiles_dir 应指向 Mods/VIbe 下
 | 登录与权限 | 二维码可能慢、过期或失败；没有完整播放权限的歌曲会被过滤 |
 | 原生设置与补帧 | 不同核心、分辨率和 FG 组合可能存在菜单或 HUD 异常；其他核心原生 MOD 标签未逐一适配，可使用 F11 |
 
-## 反馈与支持
-
-欢迎在 [GitHub Issues](https://github.com/neversaywanan/VIbe/issues) 或小黑盒私聊作者。请附核心版本、VIbe 版本、复现步骤和脱敏日志（vise.log、Mods/VIbe/plugins/ 下的相关日志）。不要发送账号、Cookie、二维码、真实播放链接、私人歌单或存档。
-
 ## English summary
 
 VIbe (formerly VI-MOD) is an unofficial GTA VI enhancement suite with native-style subtitles, NetEase/QQ/Kugou/Qishui custom radio stations and unified settings. Alpha.6 supports VISE 1.2.2. Tested on VODKA Continued Native and Darner Native; other compatible VISE platforms can use the F11 menu. This is a pre-release. Extract the main archive and run install.bat. Respect third-party rights and platform playback authorization.
+
+## 07 · 问题反馈
+
+遇到安装、登录、电台播放、字幕或性能问题，欢迎加入 **VIbe 内测反馈群**，也可以通过 [GitHub Issues](https://github.com/neversaywanan/VIbe/issues) 或小黑盒私聊作者。
+
+**QQ群：1093281584**
+
+<img src="docs/VIbe-feedback-qq.jpeg" alt="VIbe 内测反馈群二维码（QQ群 1093281584）" width="360">
+
+反馈时请尽量提供：
+
+- VIbe 版本、游戏版本、启动器及核心版本。
+- 问题表现、复现步骤及相关截图。
+- 实际核心目录下的 `vise.log`、`Mods/VIbe/plugins/vi-radio-netease.log`（电台注册和播放），以及对应平台的性能日志；酷狗问题可附 `Mods/VIbe/VI-KG-Radio/kg-performance.log`，字幕与性能问题可附 `Mods/VIbe/plugins/LeonidaSubEnhance.probe.log`。
+
+请先对日志脱敏，不要发送账号凭证、Cookie、登录二维码、真实播放链接、私人歌单或存档。
