@@ -4,10 +4,12 @@
 >
 > **原生风格字幕 · 四大音乐电台 · 游戏内统一设置**
 
-[下载 Alpha.7](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.7) · [VIbe Manager 一键安装](https://github.com/neversaywanan/VIbe-Manager/releases/tag/v1.0.0) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
+[下载 Alpha.8](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8) · [VIbe Manager 一键安装](https://github.com/neversaywanan/VIbe-Manager/releases) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
 
-**当前版本：1.0 Alpha.7 / VISE 1.2.6（Windows x64 公开内测）**  
-Darner Native、VODKA Continued、Tequila Native 和 LMB 为重点兼容与安装检查平台。最终组合仍需实际游戏回归；未显示原生 MOD 标签时按 **F11**，其他 VISE 兼容平台也可尝试。
+**当前版本：1.0 Alpha.8（Windows x64 公开内测）**  
+内置 VISE 1.2.6；CNF 2.0 / VISE 1.3.0 已有电台注册、原生 MOD 标签和网易云暂停恢复的实机日志。Darner Native、VODKA Continued、Tequila Native、LMB 等仍是重点兼容平台。不同核心的所有功能并未逐一验收。没有原生 MOD 标签时按 **F11**。
+
+> **首次安装选 Full（149.44 MiB）；已有字幕资源、覆盖升级选 Lite（78.75 MiB）。** 两者 MOD 程序相同。
 
 ## 01 · VIbe 是什么？
 
@@ -16,11 +18,11 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 - 原生风格的字幕增强，支持电台对白、歌词、路人对白和警情通报。
 - 网易云、QQ 音乐、酷狗、汽水音乐直接接入游戏电台轮盘，使用本人账号已获得完整播放权限的曲目。
 - 从游戏原生设置中的 MOD 标签管理各项功能，支持手柄；原生入口异常时保留 F11 备用。
-- Alpha.7 优化四电台、字幕与键鼠操作，采用原版风格设置菜单，适配 VISE 1.2.6，并提供独立的 VIbe Manager 管理器。
+- Alpha.8 重点改善电台暂停恢复、跨核心电台注册、切歌与歌单操作以及原生设置兼容性。网易云减少额外运行依赖。
 
 ## 02 · 模组与实机截图
 
-以下截图来自早期 VI 系列实际游戏画面，布局、文案可能与 Alpha.7 不同。
+以下截图来自早期 VI 系列实际游戏画面，布局、文案可能与 Alpha.8 不同。
 
 ### VIbe-Sub · 字幕增强
 
@@ -66,7 +68,7 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 
 | 组件 | 安装属性 | 说明 |
 | --- | --- | --- |
-| VISE 1.2.6 / ViceHook / Luau | 必装 | 需要目标启动器已安装并启用兼容 VISE；安装包提供相应运行组件 |
+| VISE / ViceHook / Luau | 必装 | 包内基线 1.2.6；目标已有较新 VISE 时不覆盖，兼容性视实际核心而定 |
 | VIbe-Native-Setting-Menu | 基础组件 | 原生配置、扫码与预览 |
 | VIbe-Sub | 基础组件 | 四路字幕及电台歌词联动，功能在游戏内开关 |
 | VIbe-Radio-Manager | 基础组件 | 公共电台注册和混音 |
@@ -81,32 +83,32 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 
 ### 推荐：VIbe Manager 一键安装
 
-[![VIbe Manager](https://img.shields.io/badge/VIbe%20Manager-下载%20v1.0.0-ff649d)](https://github.com/neversaywanan/VIbe-Manager/releases/tag/v1.0.0)
+[![VIbe Manager](https://img.shields.io/badge/VIbe%20Manager-下载最新版-ff649d)](https://github.com/neversaywanan/VIbe-Manager/releases)
 
 不必自己寻找 MOD 目录、解压更新包或逐个复制插件。
 
-1. 前往 [VIbe Manager 发布页](https://github.com/neversaywanan/VIbe-Manager/releases/tag/v1.0.0)，下载 `VIbe-Manager-1.0.0-win-x64.zip`。
+1. 前往 [VIbe Manager 发布页](https://github.com/neversaywanan/VIbe-Manager/releases)，下载最新 Windows x64 便携 ZIP（请勿继续使用旧版 1.0.0）。
 2. 完整解压至独立文件夹，运行 `VIbe-Manager.exe`。Windows 10/11 x64，无需安装 Python、Node.js 或 Rust。
-3. 选择实际游戏核心，核对 VISE 1.2.6 已安装并启用。安装或升级前请正常退出游戏。
-4. 点击一键下载并安装 VIbe，选择要使用的电台。也可导入已下载的 Full/Lite 安装包。
+3. 选择实际游戏核心，核对目标核心已安装并启用兼容 VISE（包内基线 1.2.6）。安装或升级前请正常退出游戏。
+4. 点击一键下载并安装 VIbe，选择要使用的电台。也可导入已下载的 Full/Lite 安装包。如旧版 Manager 提示版本不兼容，请更新 Manager 或使用随包 install.bat。
 5. 管理器可检测资源、开关 MOD、检查更新、备份、回滚、安全卸载及导出脱敏诊断包。识别到核心不等于所有游戏内功能都已适配。
 
 [管理器项目主页](https://github.com/neversaywanan/VIbe-Manager) · [管理器问题反馈](https://github.com/neversaywanan/VIbe-Manager/issues)
 
 ### 下载安装包（BAT 方式）
 
-前往 [Alpha.7 发布页](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.7)。
+前往 [Alpha.8 发布页](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8)。
 
 | 文件 | 适合谁 |
 | --- | --- |
-| **Full 全量包** | 首次安装，含四电台和基础原版字幕、环境音乐识别资料。 |
-| **Lite 精简包** | 已有兼容资源，或只需要自定义电台与 MOD 程序的玩家。 |
+| **[Full 全量包（149.44 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0-alpha.8/VIbe-1.0.0-alpha.8-VISE1.2.6-Full.zip)** | 首次安装，含四电台和基础原版字幕、环境音乐识别资料。 |
+| **[Lite 精简包（78.75 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0-alpha.8/VIbe-1.0.0-alpha.8-VISE1.2.6-Lite.zip)** | 已有兼容资源，或只需要自定义电台与 MOD 程序的玩家。 |
 | Corresponding-Source | 开发者、源码审查及构建。 |
 | SHA256SUMS.txt | 下载完整性校验。 |
 
 全量与精简两个包的 MOD 程序相同，均不包含约 2.3GB 的可选警情数据库、喜马拉雅、抖音、游戏本体、账号、音乐音频或缓存。
 
-1. 关闭游戏，完整解压安装包。启动器必须具备 VISE 1.2.6。
+1. 关闭游戏，完整解压安装包。启动器须具备兼容 VISE。包内基线为 1.2.6，已有较新 VISE 不会被覆盖。
 2. 双击 `install.bat`，根据实际核心路径选择目标；如果有 Native/Classic 两种模式，请选实际使用的一种。
 3. 选择四电台中需要的组件。安装器检查冲突、校验文件、备份旧版，保留符合要求的本地账号、配置和资料。
 4. 启动游戏，进入「设置 → MOD」，原生标签没有显示则按 F11。卸载可通过管理器或已安装 VIbe 目录内的 `uninstall.cmd`。
@@ -117,7 +119,8 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 
 | 平台 | 状态 |
 | --- | --- |
-| Darner Native | 本轮重点开发与实机反馈平台，最终组合需要回归 |
+| LARP CNF 2.0 / VISE 1.3.0 | 已观察电台注册、原生设置以及网易云暂停恢复；完整控制与全部功能仍待回归 |
+| Darner Native | 重点开发与实机反馈平台，最终组合需要回归 |
 | VODKA Continued（Native） | 已有电台实机反馈，最终组合需要回归 |
 | Tequila Native、LMB | 安装路径与离线兼容检查，实际原生设置和播放仍需验证 |
 | 其他 VISE 兼容核心 | 可尝试安装；若没有原生设置入口，使用 F11 |
@@ -132,6 +135,7 @@ Full 已含基础原版字幕及环境音乐识别资料；Lite 优先保留已�
 
 从 VI-MOD 到 VIbe，是同一个项目持续迭代，不重新计算版本。
 
+- [Alpha.8](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8)：地图暂停恢复、原生电台注册、通用输入与原生设置兼容、运行依赖和安装包体积优化。
 - [Alpha.7](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.7)：电台稳定性、大歌单、字幕、F11 菜单、键鼠适配、日志导出、VISE 1.2.6。
 - [Alpha.6](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.6)：汽水电台、四台同时显示在电台轮盘中、字幕性能提升、VISE 1.2.2 与菜单修复。
 - [Alpha.5](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.5)：更名、VISE 1.2.0、字幕与电台体验、安装结构升级。
@@ -155,19 +159,19 @@ Full 已含基础原版字幕及环境音乐识别资料；Lite 优先保留已�
 
 原创代码采用 [GPL-3.0-only](LICENSE)，第三方依赖各自保留原许可，见随包 licenses 及对应源码附件。原游戏、商标、音乐及字幕归各权利人所有，本项目并非 Rockstar Games 或音乐平台官方产品。
 
-## 06 · 已知问题（Alpha.7）
+## 06 · 已知问题（Alpha.8）
 
 | 模块 | 仍需内测的情况 |
 | --- | --- |
 | 警情 | 0 星、升星或消星可能漏报、延迟、误报、缺少翻译 |
 | 路人/歌词 | 复杂场景可能卡顿、字幕闪烁或不同步；环境音乐识别依赖设置与本地索引 |
-| 电台 | 首播、快速切台、耳机及收音机仍需回归；离车后可听空间音频的字幕可能提前隐藏；个别自定义电台歌曲不显示歌词仍需排查 |
+| 电台 | 特定地图退台场景、首播、快速切台、耳机及收音机仍需回归；离车后可听空间音频的字幕可能提前隐藏；个别自定义电台歌曲不显示歌词仍需排查 |
 | 登录与权限 | 二维码可能慢、过期或失败；没有完整播放权限的歌曲会被过滤 |
 | 原生设置与补帧 | 不同核心、分辨率和 FG 组合可能存在菜单或 HUD 异常；其他核心原生 MOD 标签未逐一适配，可使用 F11 |
 
 ## English summary
 
-VIbe (formerly VI-MOD) is an unofficial GTA VI enhancement suite with native-style subtitles, NetEase/QQ/Kugou/Qishui custom radio stations and unified settings. Alpha.7 targets VISE 1.2.6. Darner Native, VODKA Continued, Tequila Native and LMB are priority compatibility targets; final in-game regression remains ongoing. This is a pre-release. Use VIbe Manager or extract an installation archive and run install.bat; use F11 if the native settings tab is unavailable. Respect third-party rights and platform playback authorization.
+VIbe (formerly VI-MOD) is an unofficial GTA VI enhancement suite with native-style subtitles, NetEase/QQ/Kugou/Qishui custom radio stations and unified settings. Alpha.8 bundles VISE 1.2.6 as baseline. CNF 2.0 with VISE 1.3.0 has actual radio registration, native settings and NetEase pause/resume evidence; Darner Native, VODKA Continued, Tequila Native and LMB remain priority compatibility targets. Full in-game regression remains ongoing. This is a pre-release. Use VIbe Manager or extract an installation archive and run install.bat; use F11 if the native settings tab is unavailable. Respect third-party rights and platform playback authorization.
 
 ## 07 · 问题反馈
 
