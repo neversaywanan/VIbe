@@ -4,12 +4,12 @@
 >
 > **原生风格字幕 · 四大音乐电台 · 游戏内统一设置**
 
-[下载 Alpha.8](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8) · [VIbe Manager 一键安装](https://github.com/neversaywanan/VIbe-Manager/releases) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
+[下载 1.0.0 正式版](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0) · [VIbe Manager 一键安装](https://github.com/neversaywanan/VIbe-Manager/releases) · [全部版本](https://github.com/neversaywanan/VIbe/releases) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/neversaywanan/VIbe/issues)
 
-**当前版本：1.0 Alpha.8（Windows x64 公开内测）**  
-内置 VISE 1.2.6；CNF 2.0 / VISE 1.3.0 已有电台注册、原生 MOD 标签和网易云暂停恢复的实机日志。Darner Native、VODKA Continued、Tequila Native、LMB 等仍是重点兼容平台。不同核心的所有功能并未逐一验收。没有原生 MOD 标签时按 **F11**。
+**当前版本：1.0.0 正式版（Windows x64）**  
+内置 VISE 1.2.6；CNF 2.0 / VISE 1.3.0 已有电台注册、原生 MOD 标签和网易云暂停恢复的实机日志。Darner Native、VODKA Continued、Tequila Native、LMB 等仍是重点兼容平台。1.0.0 的字幕和图标升级已通过离线回归并部署到 CNF；不同核心的全部功能仍需实机验收。没有原生 MOD 标签时按 **F11**。
 
-> **首次安装选 Full（149.44 MiB）；已有字幕资源、覆盖升级选 Lite（78.75 MiB）。** 两者 MOD 程序相同。
+> **首次安装选 Full（146.46 MiB）；已有字幕资源、覆盖升级选 Lite（77.25 MiB）。** 两者 MOD 程序相同。
 
 ## 01 · VIbe 是什么？
 
@@ -18,15 +18,15 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 - 原生风格的字幕增强，支持电台对白、歌词、路人对白和警情通报。
 - 网易云、QQ 音乐、酷狗、汽水音乐直接接入游戏电台轮盘，使用本人账号已获得完整播放权限的曲目。
 - 从游戏原生设置中的 MOD 标签管理各项功能，支持手柄；原生入口异常时保留 F11 备用。
-- Alpha.8 重点改善电台暂停恢复、跨核心电台注册、切歌与歌单操作以及原生设置兼容性。网易云减少额外运行依赖。
+- 1.0.0 优化 3D 路人字幕跟随与显示稳定性，四个电台可独立切换原版、VI 风格、艺术三套图标。
 
 ## 02 · 模组与实机截图
 
-以下截图来自早期 VI 系列实际游戏画面，布局、文案可能与 Alpha.8 不同。
+以下截图来自早期 VI 系列实际游戏画面，布局、文案可能与 1.0.0 不同。
 
 ### VIbe-Sub · 字幕增强
 
-四路独立 HUD，支持单语/双语、字号、颜色、透明度和位置设置。音乐支持 KTV 逐字高亮、当前歌词突出及长间奏显示；路人支持实验性 3D 头顶字幕。警情采用新捕获与文本关联方案，无需大型警情数据库即可运行，若检测到现有兼容数据库会自动使用，最多三条独立播报。R15 增加自动兼容：字幕数据读取失败时通过 VISE 官方接口传输，恢复后切回原路径。
+四路独立 HUD，支持单语/双语、字号、颜色、透明度和位置设置。音乐支持 KTV 逐字高亮、当前歌词突出及长间奏显示；路人支持 3D 头顶字幕，1.0.0 改善跟随、坐标稳定性与人物关联。警情采用新捕获与文本关联方案，无需大型警情数据库即可运行，若检测到现有兼容数据库会自动使用，最多三条独立播报。R15 增加自动兼容：字幕数据读取失败时通过 VISE 官方接口传输，恢复后切回原路径。
 
 ![双语歌词与 KTV](docs/screenshots/03-vi-sub-bilingual-lyrics.jpg)
 ![3D 路人字幕](docs/screenshots/04-vi-sub-3d-npc.jpg)
@@ -51,6 +51,8 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 ### VIbe-QS-Radio · 汽水音乐
 
 扫码登录，选择个人歌单，在游戏轮盘中收听有权限的歌曲。支持与其他三台电台同时使用。
+
+每个电台的配置页均有「图标风格」选项，可独立选择原版（默认）、VI 风格或艺术，支持运行中切换。
 
 四个电台均支持在轮盘开启时按住 **← + X/B** 切歌、**← + LT/RT** 预选歌单，松开 ← 后提交歌单切换。键鼠用户可在轮盘内按 **PageUp/PageDown** 切歌、**Shift + PageUp/PageDown** 切换歌单。
 
@@ -97,16 +99,16 @@ VIbe 希望让字幕与音乐真正融入游戏，而不是在游戏之外再打
 
 ### 下载安装包（BAT 方式）
 
-前往 [Alpha.8 发布页](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8)。
+前往 [1.0.0 正式版发布页](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0)。
 
 | 文件 | 适合谁 |
 | --- | --- |
-| **[Full 全量包（149.44 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0-alpha.8/VIbe-1.0.0-alpha.8-VISE1.2.6-Full.zip)** | 首次安装，含四电台和基础原版字幕、环境音乐识别资料。 |
-| **[Lite 精简包（78.75 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0-alpha.8/VIbe-1.0.0-alpha.8-VISE1.2.6-Lite.zip)** | 已有兼容资源，或只需要自定义电台与 MOD 程序的玩家。 |
+| **[Full 全量包（146.46 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0/VIbe-1.0.0-VISE1.2.6-Full.zip)** | 首次安装，含四电台和基础原版字幕、环境音乐识别资料。 |
+| **[Lite 精简包（77.25 MiB）](https://github.com/neversaywanan/VIbe/releases/download/v1.0.0/VIbe-1.0.0-VISE1.2.6-Lite.zip)** | 已有兼容资源，或只需要自定义电台与 MOD 程序的玩家。 |
 | Corresponding-Source | 开发者、源码审查及构建。 |
 | SHA256SUMS.txt | 下载完整性校验。 |
 
-全量与精简两个包的 MOD 程序相同，均不包含约 2.3GB 的可选警情数据库、喜马拉雅、抖音、游戏本体、账号、音乐音频或缓存。
+全量与精简两个包的 MOD 程序相同，均不包含约 2.3GB 的可选警情数据库、游戏本体、账号、音乐音频或缓存。
 
 1. 关闭游戏，完整解压安装包。启动器须具备兼容 VISE。包内基线为 1.2.6，已有较新 VISE 不会被覆盖。
 2. 双击 `install.bat`，根据实际核心路径选择目标；如果有 Native/Classic 两种模式，请选实际使用的一种。
@@ -135,6 +137,7 @@ Full 已含基础原版字幕及环境音乐识别资料；Lite 优先保留已�
 
 从 VI-MOD 到 VIbe，是同一个项目持续迭代，不重新计算版本。
 
+- [1.0.0 正式版](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0)：3D 路人字幕跟随优化、字幕稳定性、三套电台图标与正式版安装卸载兼容。
 - [Alpha.8](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.8)：地图暂停恢复、原生电台注册、通用输入与原生设置兼容、运行依赖和安装包体积优化。
 - [Alpha.7](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.7)：电台稳定性、大歌单、字幕、F11 菜单、键鼠适配、日志导出、VISE 1.2.6。
 - [Alpha.6](https://github.com/neversaywanan/VIbe/releases/tag/v1.0.0-alpha.6)：汽水电台、四台同时显示在电台轮盘中、字幕性能提升、VISE 1.2.2 与菜单修复。
@@ -159,9 +162,9 @@ Full 已含基础原版字幕及环境音乐识别资料；Lite 优先保留已�
 
 原创代码采用 [GPL-3.0-only](LICENSE)，第三方依赖各自保留原许可，见随包 licenses 及对应源码附件。原游戏、商标、音乐及字幕归各权利人所有，本项目并非 Rockstar Games 或音乐平台官方产品。
 
-## 06 · 已知问题（Alpha.8）
+## 06 · 已知问题（1.0.0）
 
-| 模块 | 仍需内测的情况 |
+| 模块 | 仍需实机反馈的情况 |
 | --- | --- |
 | 警情 | 0 星、升星或消星可能漏报、延迟、误报、缺少翻译 |
 | 路人/歌词 | 复杂场景可能卡顿、字幕闪烁或不同步；环境音乐识别依赖设置与本地索引 |
@@ -171,11 +174,11 @@ Full 已含基础原版字幕及环境音乐识别资料；Lite 优先保留已�
 
 ## English summary
 
-VIbe (formerly VI-MOD) is an unofficial GTA VI enhancement suite with native-style subtitles, NetEase/QQ/Kugou/Qishui custom radio stations and unified settings. Alpha.8 bundles VISE 1.2.6 as baseline. CNF 2.0 with VISE 1.3.0 has actual radio registration, native settings and NetEase pause/resume evidence; Darner Native, VODKA Continued, Tequila Native and LMB remain priority compatibility targets. Full in-game regression remains ongoing. This is a pre-release. Use VIbe Manager or extract an installation archive and run install.bat; use F11 if the native settings tab is unavailable. Respect third-party rights and platform playback authorization.
+VIbe (formerly VI-MOD) is an unofficial GTA VI enhancement suite with native-style subtitles, NetEase/QQ/Kugou/Qishui custom radio stations and unified settings. Version 1.0.0 uses VISE 1.2.6 as baseline. CNF 2.0 with VISE 1.3.0 has actual radio registration, native settings and NetEase pause/resume evidence; Darner Native, VODKA Continued, Tequila Native and LMB remain priority compatibility targets. Full in-game regression remains ongoing. The 1.0.0 release adds three selectable icon themes per station and improved 3D NPC subtitle tracking. Final in-game checks across launcher and frame-generation combinations remain ongoing. Use VIbe Manager or extract an installation archive and run install.bat; use F11 if the native settings tab is unavailable. Respect third-party rights and platform playback authorization.
 
 ## 07 · 问题反馈
 
-遇到安装、登录、电台播放、字幕或性能问题，欢迎加入 **VIbe 内测反馈群**，也可以通过 [GitHub Issues](https://github.com/neversaywanan/VIbe/issues) 或小黑盒私聊作者。
+遇到安装、登录、电台播放、字幕或性能问题，欢迎加入 **VIbe 反馈群**，也可以通过 [GitHub Issues](https://github.com/neversaywanan/VIbe/issues) 或小黑盒私聊作者。
 
 **QQ群：1093281584**
 
